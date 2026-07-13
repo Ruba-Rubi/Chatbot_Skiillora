@@ -1,0 +1,27 @@
+# API Framework
+fastapi
+uvicorn[standard]
+
+# UI
+streamlit>=1.35
+
+# Google Gemini AI
+google-generativeai>=0.8
+
+# Data
+pandas
+openpyxl
+
+# PDF
+pypdf
+
+# HTTP
+requests
+
+# Voice (Speech-to-Text for /voice-ask endpoint)
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+
+# OCR (optional - for FIR images without Gemini vision)
+Pillow
+# pytesseract

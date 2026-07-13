@@ -1,0 +1,10 @@
+venv/
+venv_clean/
+venv_clean_new/
+__pycache__/
+*.pyc
+*.log
+*.err.log
+logs/
+data/query_cache.json
+.env
