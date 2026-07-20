@@ -7,7 +7,7 @@ Educational guide for platform users on verification, policies & fraud preventio
 from fastapi import FastAPI, Query, HTTPException, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
 import json, os, re, requests, time
-import backend.rag as rag
+import rag
 
 app = FastAPI(title="Skillora API", version="1.0")
 
@@ -435,7 +435,3 @@ async def upload_ppc_laws(file: UploadFile = File(...)):
     folder = os.path.join(BASE_DIR, "data", "ppc_laws")
     return _save_and_ingest(folder, file, rag.ingest_ppc_laws)
 
-@app.post("/upload_ppc_laws")
-async def upload_ppc_laws(file: UploadFile = File(...)):
-    folder = os.path.join(BASE_DIR, "data", "ppc_laws")
-    return _save_and_ingest(folder, file, rag.ingest_ppc_laws)
