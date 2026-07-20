@@ -8,7 +8,7 @@ import os
 
 import requests
 import streamlit as st
-import streamlit.components.v1 as components
+# streamlit.components.v1 kept for backward compat if needed elsewhere
 
 
 st.set_page_config(
@@ -72,7 +72,7 @@ def ask_backend(query, user_type, category):
 
 
 def voice_input_component():
-    components.html("""
+    st.html("""
         <div style="display:flex;align-items:center;gap:10px;margin:6px 0;">
             <button onclick="startVoice()" style="padding:8px 18px;border-radius:999px;border:none;
                 background:linear-gradient(135deg,#2583ff,#1557d6);color:#fff;font-weight:800;
@@ -96,13 +96,13 @@ def voice_input_component():
             r.start();
         }
         </script>
-    """, height=55)
+    """)
 
 
 def tts_component(text: str):
     """Browser speechSynthesis se last AI reply sunao."""
     safe = text.replace("`", "'").replace("\\", "\\\\").replace('"', '\\"').replace("\n", " ")
-    components.html(
+    st.html(
         f"""
         <button onclick="speakText()" style="
             padding:6px 16px; border-radius:999px; border:none;
@@ -121,8 +121,7 @@ def tts_component(text: str):
             window.speechSynthesis.speak(u);
         }}
         </script>
-        """,
-        height=44,
+        """
     )
 
 

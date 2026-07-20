@@ -8,3 +8,4 @@ __pycache__/
 logs/
 data/query_cache.json
 .env
+.claude/
