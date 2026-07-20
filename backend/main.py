@@ -7,7 +7,7 @@ Educational guide for platform users on verification, policies & fraud preventio
 from fastapi import FastAPI, Query, HTTPException, UploadFile, File
 from fastapi.middleware.cors import CORSMiddleware
 import json, os, re, requests, time
-import backend.rag as rag
+import rag
 
 app = FastAPI(title="Skillora API", version="1.0")
 
