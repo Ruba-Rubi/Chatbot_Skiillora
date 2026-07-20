@@ -18,10 +18,9 @@ pypdf
 # HTTP
 requests
 
-# Voice (Speech-to-Text for /voice-ask endpoint)
+# Voice (Speech-to-Text)
 SpeechRecognition==3.10.4
-PyAudio==0.2.14
 
-# OCR (optional - for FIR images without Gemini vision)
+# OCR
 Pillow
 # pytesseract
